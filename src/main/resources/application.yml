@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-agent
+  main:
+    web-application-type: none
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.1:8b
