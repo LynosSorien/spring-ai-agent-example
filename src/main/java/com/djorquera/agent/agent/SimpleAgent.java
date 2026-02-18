@@ -16,7 +16,7 @@ public class SimpleAgent {
   private final ChatClient chatClient;
   private final List<ToolCallback> toolCallbacks;
   private final DummyRule rule = new DummyRule(
-      "You are a Spring AI agent. Reply briefly and confirm readiness to connect an MCP server.");
+      "You are a Spring AI agent.");
 
   public SimpleAgent(ChatClient.Builder builder, AnnotatedTools annotatedTools) {
     this.chatClient = builder.build();
